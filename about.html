@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Aleena Rose - Data Scientist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #050816;
+        background-image: url('banner-bg.png');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-blend-mode: lighten;
+        background-repeat: no-repeat;
+        font-family: 'Open Sans', sans-serif;
+        min-height: 100vh;
+        line-height: 1.6;
+        color: #e0e0e0;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(33, 33, 33, 0.95);
+        backdrop-filter: blur(10px);
+        padding: 20px 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 40px;
+    }
+
+    .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 60px;
+    }
+
+    .nav-links li a {
+        text-decoration: none;
+        color: #d0b3ff;
+        font-weight: 600;
+        font-size: 18px;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .nav-links li:nth-child(2) a {
+        color: #ff80ab;
+    }
+
+    .nav-links li a:hover {
+        color: #ff80ab;
+        transform: translateY(-2px);
+    }
+
+    .nav-links li a::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: #ff80ab;
+        transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover::after {
+        width: 100%;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 2rem 2rem;
+    }
+
+    .main-title {
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: #ff80ab;
+        margin-bottom: 2rem;
+    }
+
+    .intro-text {
+        font-size: 1.1rem;
+        color: #cbbcf6;
+        margin-bottom: 3rem;
+        line-height: 1.7;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #ff80ab;
+        margin: 3rem 0 2rem 0;
+    }
+
+    .education-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 3rem;
+        box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .education-table th {
+        background-color: #1f1f1f;
+        color: #ffb3c6;
+        padding: 1rem;
+        text-align: left;
+        font-weight: 600;
+        font-size: 1rem;
+    }
+
+    .education-table td {
+        background-color: rgba(255, 255, 255, 0.05);
+        color: #e0e0e0;
+        padding: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        font-weight: 500;
+    }
+
+    .education-table tr:last-child td {
+        border-bottom: none;
+    }
+
+    .experience-container {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 3rem;
+        align-items: start;
+    }
+
+    .experience-content {
+        position: relative;
+    }
+
+    .timeline-item {
+        background-color: rgba(255, 255, 255, 0.05);
+        border-radius: 20px;
+        padding: 1rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    }
+
+    .timeline-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .job-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #d0b3ff;
+        margin-bottom: 0.5rem;
+    }
+
+    .job-details {
+        font-size: 0.95rem;
+        color: #cbbcf6;
+        margin-bottom: 1rem;
+        font-weight: 500;
+    }
+
+    .job-responsibilities {
+        list-style: none;
+        margin-left: 1rem;
+    }
+
+    .job-responsibilities li {
+        color: #cbbcf6;
+        margin-bottom: 0.5rem;
+        position: relative;
+        padding-left: 1.5rem;
+    }
+
+    .job-responsibilities li::before {
+        content: '•';
+        color: #ff80ab;
+        font-size: 1.2rem;
+        position: absolute;
+        left: 0;
+    }
+
+    .leadership-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #d0b3ff;
+        margin-bottom: 1rem;
+    }
+
+    .leadership-item {
+        margin-bottom: 1.5rem;
+    }
+
+    .leadership-role {
+        font-weight: 600;
+        color: #ff80ab;
+        margin-bottom: 0.3rem;
+    }
+
+    .leadership-description {
+        color: #cbbcf6;
+        margin-left: 1.5rem;
+        position: relative;
+        padding-left: 1rem;
+    }
+
+    .leadership-description::before {
+        content: '○';
+        color: #ff80ab;
+        position: absolute;
+        left: 0;
+    }
+
+    .image-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .profile-image-1,
+    .profile-image-2 {
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 8px 32px rgba(255, 255, 255, 0.1);
+        border: 5px solid rgba(255, 255, 255, 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .profile-image-1:hover,
+    .profile-image-2:hover {
+        transform: scale(1.05);
+    }
+
+    @media (max-width: 992px) {
+        .experience-container {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .main-title {
+            font-size: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .nav-links {
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+        }
+
+        .main-title {
+            font-size: 2.5rem;
+        }
+
+        .container {
+            padding: 100px 1rem 1rem;
+        }
+
+        .education-table th,
+        .education-table td {
+            padding: 0.7rem;
+            font-size: 0.9rem;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .education-table th,
+        .education-table td {
+            padding: 0.5rem;
+            font-size: 0.8rem;
+        }
+    }
+</style>
+
+</head>
+<body>
+   <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container">
+        <h1 class="main-title">About Me</h1>
+        
+        <p class="intro-text">
+            Hi! I'm Aleena Rose Parokkaran — an aspiring data scientist, a creative event strategist, and a tech enthusiast currently pursuing my B.Tech in Computer Science with a minor in Data Science.<br><br>
+            I love blending analytical thinking with human-centered design. Whether it's exploring the depths of mental health data, optimizing system processes, or organizing impactful student events, I bring passion, purpose, and problem-solving to the table.
+        </p>
+
+        <h2 class="section-title">Education</h2>
+        
+        <table class="education-table">
+            <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.Tech - Computer Science (Minor in Data Science)</td>
+                    <td>Lovely Professional University, Punjab</td>
+                    <td>2023-2027</td>
+                    <td>CGPA: 8.1</td>
+                </tr>
+                <tr>
+                    <td>12th Grade (CBSE)</td>
+                    <td>Sacred Hearts CGHS, Thrissur</td>
+                    <td>2021-2023</td>
+                    <td>Grade: 97.5%</td>
+                </tr>
+                <tr>
+                    <td>10th Grade (CBSE)</td>
+                    <td>St. Mary's Catholic High School, UAE</td>
+                    <td>2020-2021</td>
+                    <td>Grade: 94%</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-title">Experience</h2>
+        
+        <div class="ec-wrapper">
+            <!-- Left side List -->
+            <div class="ec-list custom-scrollbar">
+                <div class="ec-item active">
+                    <h3 class="ec-title">AZRAQ</h3>
+                    <p class="ec-date">Student Intern | Jul 2024 – Aug 2024 | Hybrid | UAE</p>
+                    <ul class="ec-points">
+                        <li>Researched mangrove ecosystems and conservation strategies</li>
+                        <li>Designed interview frameworks and engaged with experts</li>
+                        <li>Contributed to awareness initiatives through analysis</li>
+                    </ul>
+                </div>
+                
+                <div class="ec-item">
+                    <h3 class="ec-title">Pain & Palliative Care Society</h3>
+                    <p class="ec-date">Student Volunteer | Dec 2024 – Jan 2025 | On-site | Kerala</p>
+                    <ul class="ec-points">
+                        <li>Managed patient medical data and documentation</li>
+                        <li>Enhanced communication skills through emotional support efforts</li>
+                    </ul>
+                </div>
+                
+                <div class="ec-item">
+                    <h3 class="ec-title">Hult Prize 2024</h3>
+                    <p class="ec-date">Co-Campus Director | 2024</p>
+                    <ul class="ec-points">
+                        <li>Led LPU's hosting of the global entrepreneurship competition</li>
+                        <li>Mentored student teams and organized successful pitch events</li>
+                    </ul>
+                </div>
+                
+                <div class="ec-item">
+                    <h3 class="ec-title">Department of Youth Capital (DYC)</h3>
+                    <p class="ec-date">Core Team | 2024</p>
+                    <ul class="ec-points">
+                        <li>Planned & hosted university-wide cultural and tech events</li>
+                        <li>Managed logistics and coordinated with external speakers</li>
+                    </ul>
+                </div>
+                
+                <div class="ec-item">
+                    <h3 class="ec-title">IGC MUN 2024</h3>
+                    <p class="ec-date">Data Operations Manager | 2024</p>
+                    <ul class="ec-points">
+                        <li>Oversaw backend data systems and event logistics for the entire conference</li>
+                        <li>Streamlined registration processes and ensured seamless data flow</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Right side CardSwap -->
+            <div class="ec-cardswap-container">
+                <div class="ec-card">
+                    <img src="ngo.jpg" alt="AZRAQ">
+                    <div class="ec-img-overlay">
+                        <h3>AZRAQ</h3>
+                        <div class="ec-overlay-sub">Student Intern</div>
+                    </div>
+                </div>
+                <div class="ec-card">
+                    <img src="aleena_lap.JPG" alt="Palliative Care Society">
+                    <div class="ec-img-overlay">
+                        <h3>Pain & Palliative Care</h3>
+                        <div class="ec-overlay-sub">Student Volunteer</div>
+                    </div>
+                </div>
+                <div class="ec-card">
+                    <img src="hult2.jpeg" alt="Hult Prize">
+                    <div class="ec-img-overlay">
+                        <h3>Hult Prize</h3>
+                        <div class="ec-overlay-sub">Co-Campus Director</div>
+                    </div>
+                </div>
+                <div class="ec-card">
+                    <img src="rocket.png" alt="DYC">
+                    <div class="ec-img-overlay">
+                        <h3>DYC</h3>
+                        <div class="ec-overlay-sub">Core Team</div>
+                    </div>
+                </div>
+                <div class="ec-card">
+                    <img src="aleena_cover.png" alt="IGC MUN">
+                    <div class="ec-img-overlay">
+                        <h3>IGC MUN</h3>
+                        <div class="ec-overlay-sub">Data Operations Manager</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add animation to timeline items on scroll
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateX(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Initially hide timeline items
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateX(-30px)';
+            item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(item);
+        });
+
+        // Add hover effect to table rows
+        document.querySelectorAll('.education-table tbody tr').forEach(row => {
+            row.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.2s ease';
+                this.style.boxShadow = '0 4px 15px rgba(0, 0, 0, 0.1)';
+            });
+            
+            row.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.boxShadow = 'none';
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleena Rose - Data Scientist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Open Sans', sans-serif;
+        background-color: #050816;
+        background-image: url('banner-bg.png');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-blend-mode: lighten;
+        background-repeat: no-repeat;
+        color: #e0e0e0;
+        line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(30, 30, 30, 0.95);
+        backdrop-filter: blur(10px);
+        padding: 20px 0;
+        z-index: 1000;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0 40px;
+    }
+
+    .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 60px;
+    }
+
+    .nav-links li a {
+        text-decoration: none;
+        color: #cccccc;
+        font-weight: 600;
+        font-size: 18px;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .nav-links li:nth-child(3) a {
+        color: #ff80ab;
+    }
+
+    .nav-links li a:hover {
+        color: #ff80ab;
+        transform: translateY(-2px);
+    }
+
+    .nav-links li a::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: #ff80ab;
+        transition: width 0.3s ease;
+    }
+
+    .nav-links li a:hover::after {
+        width: 100%;
+    }
+
+    /* Main Content */
+    .main-content {
+        margin-top: 40px;
+        padding: 2rem 0;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+    }
+
+    .page-title {
+        font-size: 4rem;
+        font-weight: 700;
+        text-align: center;
+        color: #ff80ab;
+        margin-bottom: 3rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .project-card {
+        perspective: 1000px;
+        height: 400px;
+    }
+
+    .card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.8s ease-in-out;
+        transform-style: preserve-3d;
+        cursor: pointer;
+    }
+
+    .project-card:hover .card-inner {
+        transform: rotateY(180deg);
+    }
+
+    .card-front,
+    .card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+        overflow: hidden;
+    }
+
+    .card-front {
+        background: #1e1e1e;
+    }
+
+    .card-back {
+        background: linear-gradient(135deg, #553566, #7e4d97);
+        color: white;
+        transform: rotateY(180deg);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+    }
+
+    .project-image {
+        width: 100%;
+        height: 60%;
+        object-fit: cover;
+    }
+
+    .project-info {
+        padding: 1.5rem;
+        height: 40%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .project-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+        color: #fd99c0;
+        margin-bottom: 0.5rem;
+    }
+
+    .project-description {
+        font-size: 0.9rem;
+        color: #cccccc;
+        line-height: 1.4;
+    }
+
+    /* Back Card Content */
+    .tech-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        color: #fd883d;
+    }
+
+    .tech-list {
+        list-style: none;
+        margin-bottom: 2rem;
+    }
+
+    .tech-item {
+        background: rgba(255, 255, 255, 0.1);
+        margin: 0.5rem 0;
+        padding: 0.5rem 1rem;
+        border-radius: 25px;
+        font-weight: 500;
+        backdrop-filter: blur(10px);
+        color: #fff;
+    }
+
+    .github-btn {
+        background: linear-gradient(45deg, #fd883d, #ff9999);
+        color: white;
+        text-decoration: none;
+        padding: 0.8rem 2rem;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(255, 255, 255, 0.05);
+    }
+
+    .github-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
+    }
+
+    /* Bottom Projects Row */
+    .bottom-projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+        justify-items: center;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .page-title {
+            font-size: 3rem;
+        }
+
+        .projects-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            height: 350px;
+        }
+
+        .container {
+            padding: 0 1rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .page-title {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            gap: 1rem;
+        }
+
+        .nav-links li a {
+            font-size: 0.9rem;
+        }
+    }
+</style>
+
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">Projects</h1>
+            
+            <!-- Top Row Projects -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img1.jpg" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Python</li>
+                                <li class="tech-item">NumPy</li>
+                                <li class="tech-item">Pandas</li>
+                                <li class="tech-item">Matplotlib</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn" target="_blank" >View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img2.png" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">React</li>
+                                <li class="tech-item">JavaScript</li>
+                                <li class="tech-item">CSS3</li>
+                                <li class="tech-item">Node.js</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img3.jpg" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Machine Learning</li>
+                                <li class="tech-item">TensorFlow</li>
+                                <li class="tech-item">Scikit-learn</li>
+                                <li class="tech-item">Python</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img4.png" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Flutter</li>
+                                <li class="tech-item">Dart</li>
+                                <li class="tech-item">Firebase</li>
+                                <li class="tech-item">API Integration</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row Projects -->
+            <div class="bottom-projects">
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img5.jpg" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Vue.js</li>
+                                <li class="tech-item">TypeScript</li>
+                                <li class="tech-item">Express.js</li>
+                                <li class="tech-item">MongoDB</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img6.jpg" alt="Analysis of Trends" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Analysis of Trends</h3>
+                                <p class="project-description">Add a little bit of body text. Add a little bit of body text. Add a little bit of body text. Add a little bit of body text.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Django</li>
+                                <li class="tech-item">PostgreSQL</li>
+                                <li class="tech-item">Docker</li>
+                                <li class="tech-item">AWS</li>
+                            </ul>
+                            <a href="https://github.com" class="github-btn">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

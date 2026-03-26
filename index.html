@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleena Rose - Data Scientist</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Barlow+Condensed:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="aleena_cover.png" alt="Aleena Rose" class="profile-image"
+                        style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                </div>
+                <!-- Social Icons -->
+                <div class="social-icons" style="margin-top: 25px; justify-content: center;">
+                    <a href="https://github.com/Aleena1205" target="_blank" class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 0C5.374 0 0 5.373 0 12 0 17.302 3.438 21.8 8.207 23.387c.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aleena-parokkaran/" target="_blank" class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:aleenarose2005@gmail.com" class="social-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.904.732-1.636 1.636-1.636h.909L12 11.182 21.455 3.82h.909c.904 0 1.636.733 1.636 1.637z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-text">
+                <h2 class="intro-text">Hi, I am</h2>
+                <h1 class="name">ALEENA ROSE</h1>
+                <h3 class="subtitle">An aspiring <span class="highlight" id="typing-text"></span></h3>
+                <a href="Aleena_Rose_Resume.pdf" download>
+                    <button class="download-btn">Download Resume</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="page-section" id="about" style="min-height: auto; padding-top: 40px; padding-bottom: 20px;">
+        <div class="container">
+            <h2 class="page-title" style="margin-bottom: 2rem;">About Me</h2>
+            <div
+                style="text-align: center; max-width: 900px; margin: 0 auto; line-height: 1.8; font-size: 1.15rem; color: #ccc; background: rgba(21, 18, 36, 0.55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <p>I am Aleena Rose Parokkaran, a Computer Science student at Lovely Professional University and an
+                    aspiring data scientist with a strong interest in analytics and machine learning. I am passionate
+                    about leveraging data to uncover meaningful insights and build impactful, real-world solutions. My
+                    goal is to develop efficient predictive models and data-driven systems that support smarter
+                    decision-making and create measurable value.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="page-section" id="skills" style="min-height: auto; padding-top: 60px; padding-bottom: 20px;">
+        <div class="container">
+            <h2 class="page-title">Skills</h2>
+
+            <div class="skills-grid">
+                <!-- Languages -->
+                <div class="skills-card">
+                    <h3 class="skills-card-title">Languages</h3>
+                    <div class="skills-pill-container">
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                alt="" width="45" height="45"> Python</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+                                alt="" width="45" height="45"> C++</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                                alt="" width="45" height="45"> Java</span>
+                    </div>
+                </div>
+
+                <!-- Frameworks -->
+                <div class="skills-card">
+                    <h3 class="skills-card-title">Frameworks & Libraries</h3>
+                    <div class="skills-pill-container">
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+                                alt="" width="45" height="45"> Pandas</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
+                                alt="" width="45" height="45"> NumPy</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg"
+                                alt="" width="45" height="45"> Matplotlib</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg"
+                                onerror="this.src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg'"
+                                alt="" width="45" height="45"> Scikit-learn</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                alt="" width="45" height="45"> Seaborn</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skills-card">
+                    <h3 class="skills-card-title">Tools & Platforms</h3>
+                    <div class="skills-pill-container">
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                                alt="" width="45" height="45"> Git</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                                onerror="this.style.filter='invert(1)'" alt="" width="45" height="45"
+                                style="filter: invert(1);"> GitHub</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg"
+                                alt="" width="45" height="45"> Jupyter Notebook</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                alt="" width="45" height="45"> Visual Studio Code</span>
+                        <span class="tech-skill"><img
+                                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                                alt="" width="45" height="45"> MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-card">
+                    <h3 class="skills-card-title">Soft Skills</h3>
+                    <div class="skills-pill-container">
+                        <span class="skill-pill">Communication</span>
+                        <span class="skill-pill">Collaboration</span>
+                        <span class="skill-pill">Problem-Solving</span>
+                        <span class="skill-pill">Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="page-section" id="projects">
+        <div class="container">
+            <h2 class="page-title">Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img1.jpg" alt="Life Expectancy Analysis" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Life Expectancy Analysis</h3>
+                                <p class="project-description">Nov’ 23 - Dec’ 23 | Interactive Power BI dashboard
+                                    evaluating global life expectancy trends.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Power BI</li>
+                                <li class="tech-item">DAX</li>
+                                <li class="tech-item">Power Query</li>
+                                <li class="tech-item">Excel</li>
+                            </ul>
+                            <p class="project-details">Built DAX measures & What-If params to evaluate impact of
+                                healthcare, education, & mortality. Enabled dynamic analysis via drill-throughs.</p>
+                            <div style="display: flex; gap: 15px; margin-top: 10px;">
+                                <button class="github-btn preview-btn" data-modal="modal-1">Preview</button>
+                                <a href="https://github.com/Aleena1205" class="github-btn" target="_blank">View
+                                    GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img2.png" alt="LockX" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">LockX – Deadlock Detection</h3>
+                                <p class="project-description">Mar’ 24 - Apr’ 24 | Graph-based deadlock detection system
+                                    using resource allocation.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Python</li>
+                                <li class="tech-item">Graph Algorithms</li>
+                                <li class="tech-item">Data Structures</li>
+                            </ul>
+                            <p class="project-details">Simulated OS scenarios to identify cyclic dependencies. Evaluated
+                                system reliability and limitations.</p>
+                            <div style="display: flex; gap: 15px; margin-top: 10px;">
+                                <button class="github-btn preview-btn" data-modal="modal-2">Preview</button>
+                                <a href="https://github.com/Aleena1205" class="github-btn" target="_blank">View
+                                    GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="img3.jpg" alt="Mental Health Data Analysis" class="project-image">
+                            <div class="project-info">
+                                <h3 class="project-title">Mental Health Data Analysis</h3>
+                                <p class="project-description">Jan’ 24 - Feb’ 24 | End-to-end exploratory data analysis
+                                    on mental health.</p>
+                            </div>
+                        </div>
+                        <div class="card-back">
+                            <h4 class="tech-title">Technologies Used</h4>
+                            <ul class="tech-list">
+                                <li class="tech-item">Python</li>
+                                <li class="tech-item">Pandas & NumPy</li>
+                                <li class="tech-item">Matplotlib</li>
+                                <li class="tech-item">Seaborn</li>
+                            </ul>
+                            <p class="project-details">Created visualizations and correlation analyses to identify
+                                trends across age, gender, work stress, and lifestyle factors.</p>
+                            <div style="display: flex; gap: 15px; margin-top: 10px;">
+                                <button class="github-btn preview-btn" data-modal="modal-3">Preview</button>
+                                <a href="https://github.com/Aleena1205" class="github-btn" target="_blank">View
+                                    GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Additional Info Section -->
+    <section class="page-section" id="experience">
+        <div class="container">
+
+            <div class="experience-grid">
+
+                <!-- Training -->
+                <div class="exp-card">
+                    <h3 class="exp-title">Training</h3>
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <h4>Machine Learning with Data Science</h4>
+                            <span class="exp-date">Jun’ 24 - Jul’ 24</span>
+                        </div>
+                        <p class="exp-source"><a
+                                href="https://www.cipherschools.com/certificate/preview?id=687e59297efd6d5090703f1b"
+                                target="_blank" style="color: inherit; text-decoration: none;">Cipher Schools</a></p>
+                        <ul class="exp-bullets">
+                            <li>Applied machine learning techniques to real-world ambiguity and noisy data.</li>
+                            <li>Performed EDA, model building, and structured problem-solving.</li>
+                            <li><strong>Tech:</strong> Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Certificates -->
+                <div class="exp-card" style="padding: 30px 0; overflow: hidden;">
+                    <h3 class="exp-title" style="padding: 0 30px; margin-bottom: 25px;">Certificates</h3>
+
+                    <div class="cert-slider-wrapper">
+                        <div class="cert-slider-track">
+                            <a href="https://www.coursera.org/account/accomplishments/verify/Z06JFOCFQJH9?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="gog.png" alt="Google"></div>
+                                <div class="cert-info">
+                                    <h4>Google Data Analytics (Module 1)</h4>
+                                    <p>Google</p>
+                                </div>
+                            </a>
+                            <a href="https://www.cipherschools.com/certificate/preview?id=687e59297efd6d5090703f1b"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="cip.jpg" alt="Cipher Schools"></div>
+                                <div class="cert-info">
+                                    <h4>Machine Learning with Data Science</h4>
+                                    <p>Cipher Schools</p>
+                                </div>
+                            </a>
+                            <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs51/Course/NPTEL25CS51S34750056004397094.pdf"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="nptel-hero.png" alt="NPTEL"></div>
+                                <div class="cert-info">
+                                    <h4>Natural Language Processing</h4>
+                                    <p>NPTEL</p>
+                                </div>
+                            </a>
+
+                            <a href="https://www.freecodecamp.org/certification/fcc459833ec-0216-4ca7-9ead-95ba1b1bae31/responsive-web-design"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="free.jpg" alt="Google"></div>
+                                <div class="cert-info">
+                                    <h4>Responsive Web Design</h4>
+                                    <p>freeCodeCamp</p>
+                                </div>
+                            </a>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/XX9MH8O9UK8S?utm_source=mobile&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="uab.jpg" alt="Cipher Schools"></div>
+                                <div class="cert-info">
+                                    <h4>Digital Systems: From Logic Gates to Processors</h4>
+                                    <p>UAB</p>
+                                </div>
+                            </a>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/RHHEKV39ZM62?utm_source=mobile&utm_medium=certificate&utm_content=cert_image&utm_campaign=pdf_header_button&utm_product=course"
+                                target="_blank" class="cert-card">
+                                <div class="cert-image"><img src="ibm.png" alt="NPTEL"></div>
+                                <div class="cert-info">
+                                    <h4>Introduction to Hardware and Operating Systems</h4>
+                                    <p>IBM</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="exp-card">
+                    <h3 class="exp-title">Achievements</h3>
+                    <div class="exp-item">
+                        <div class="exp-header">
+                            <h4>Dean’s List (Top 10%)</h4>
+                            <span class="exp-date">Nov’ 24</span>
+                        </div>
+                        <p class="exp-source">Lovely Professional University</p>
+                        <p class="exp-text">Distinguished for academic excellence by securing a position among the top
+                            10% students university-wide based on overall academic performance.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Extracurricular Activity Section -->
+            <h2 class="page-title" style="margin-top: 60px; margin-bottom: 2rem;">Extracurricular Activity</h2>
+
+            <div class="ec-wrapper">
+                <!-- Left side List -->
+                <div class="ec-list custom-scrollbar">
+                    <div class="ec-item active">
+                        <h3 class="ec-title">AZRAQ</h3>
+                        <p class="ec-date">Student Intern | Jul 2024 – Aug 2024 | Hybrid | UAE</p>
+                        <ul class="ec-points">
+                            <li>Researched mangrove ecosystems and conservation strategies</li>
+                            <li>Designed interview frameworks and engaged with experts</li>
+                            <li>Contributed to awareness initiatives through analysis</li>
+                        </ul>
+                    </div>
+
+                    <div class="ec-item">
+                        <h3 class="ec-title">Pain & Palliative Care Society</h3>
+                        <p class="ec-date">Student Volunteer | Dec 2024 – Jan 2025 | On-site | Kerala</p>
+                        <ul class="ec-points">
+                            <li>Managed patient medical data and documentation</li>
+                            <li>Enhanced communication skills through emotional support efforts</li>
+                        </ul>
+                    </div>
+
+                    <div class="ec-item">
+                        <h3 class="ec-title">Hult Prize 2024</h3>
+                        <p class="ec-date">Co-Campus Director | 2024</p>
+                        <ul class="ec-points">
+                            <li>Led LPU's hosting of the global entrepreneurship competition</li>
+                            <li>Mentored student teams and organized successful pitch events</li>
+                        </ul>
+                    </div>
+
+                    <div class="ec-item">
+                        <h3 class="ec-title">Department of Youth Capital (DYC)</h3>
+                        <p class="ec-date">Core Team | 2024</p>
+                        <ul class="ec-points">
+                            <li>Planned & hosted university-wide cultural and tech events</li>
+                            <li>Managed logistics and coordinated with external speakers</li>
+                        </ul>
+                    </div>
+
+                    <div class="ec-item">
+                        <h3 class="ec-title">IGC MUN 2024</h3>
+                        <p class="ec-date">Data Operations Manager | 2024</p>
+                        <ul class="ec-points">
+                            <li>Oversaw backend data systems and event logistics for the entire conference</li>
+                            <li>Streamlined registration processes and ensured seamless data flow</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right side CardSwap -->
+                <div class="ec-cardswap-container">
+                    <div class="ec-card">
+                        <img src="aleena_lap.JPG" alt="AZRAQ">
+                        <div class="ec-img-overlay">
+                            <h3>AZRAQ</h3>
+                            <div class="ec-overlay-sub">Student Intern</div>
+                        </div>
+                    </div>
+                    <div class="ec-card">
+                        <img src="ngo.jpg" alt="Palliative Care Society">
+                        <div class="ec-img-overlay">
+                            <h3>Pain & Palliative Care</h3>
+                            <div class="ec-overlay-sub">Student Volunteer</div>
+                        </div>
+                    </div>
+                    <div class="ec-card">
+                        <img src="hult2.jpeg" alt="Hult Prize">
+                        <div class="ec-img-overlay">
+                            <h3>Hult Prize</h3>
+                            <div class="ec-overlay-sub">Co-Campus Director</div>
+                        </div>
+                    </div>
+                    <div class="ec-card">
+                        <img src="ted.jpg" alt="DYC">
+                        <div class="ec-img-overlay">
+                            <h3>DYC</h3>
+                            <div class="ec-overlay-sub">Core Team</div>
+                        </div>
+                    </div>
+                    <div class="ec-card">
+                        <img src="igc1.jpeg" alt="IGC MUN">
+                        <div class="ec-img-overlay">
+                            <h3>IGC MUN</h3>
+                            <div class="ec-overlay-sub">Data Operations Manager</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="page-section" id="education">
+        <div class="container">
+            <h2 class="page-title">Education</h2>
+
+            <div class="timeline" style="margin-left: 0;">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Technology - Computer Science and Engineering</h3>
+                        <h4>Lovely Professional University | Phagwara, Punjab</h4>
+                        <p class="timeline-date">Aug’ 23 - Present</p>
+                        <p class="timeline-grade">CGPA: 8.18</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Intermediate (Higher Secondary)</h3>
+                        <h4>Sacred Heart Convent Girls Higher Secondary School | Thrissur, Kerala</h4>
+                        <p class="timeline-date">Mar’ 21 - Mar’ 23</p>
+                        <p class="timeline-grade">Percentage: 97.5%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Matriculation</h3>
+                        <h4>St. Mary’s Catholic Higher Secondary School | Fujairah, U.A.E</h4>
+                        <p class="timeline-date">Jun’ 20 - Mar’ 21</p>
+                        <p class="timeline-grade">Percentage: 94%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="page-section" id="contact" style="padding-bottom: 80px;">
+        <div class="container">
+            <h2 class="page-title">Get In Touch</h2>
+            <div class="contact-box">
+                <p class="contact-text">Currently open for new opportunities and collaborations. Feel free to reach out!
+                </p>
+                <div class="contact-details">
+                    <a href="mailto:aleenarose2005@gmail.com" class="contact-link">
+                        <svg viewBox="0 0 24 24" class="contact-icon">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                        aleenarose2005@gmail.com
+                    </a>
+                    <a href="tel:+917306738273" class="contact-link">
+                        <svg viewBox="0 0 24 24" class="contact-icon">
+                            <path
+                                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+                        </svg>
+                        +91-7306738273
+                    </a>
+                </div>
+                <div class="contact-social">
+                    <a href="https://github.com/Aleena1205" target="_blank" class="contact-social-btn">GitHub</a>
+                    <a href="https://www.linkedin.com/in/aleena-parokkaran/" target="_blank"
+                        class="contact-social-btn">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <!-- Modal 1 -->
+    <div id="modal-1" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 class="modal-title">Life Expectancy Analysis Dashboard</h2>
+            <div class="modal-body">
+                <p>An interactive Power BI dashboard developed to analyze global life expectancy trends from 2000–2015
+                    across 190+ countries. The project focuses on extracting analytical insights from data rather than
+                    only presenting visuals.</p>
+                <p>The dashboard examines key socio-economic drivers such as schooling, adult mortality, GDP, and
+                    healthcare spending to understand their influence on life expectancy. Users can explore global
+                    patterns, compare developed vs developing countries, and perform detailed country-level analysis.
+                </p>
+                <p>A What-If scenario analysis was implemented using conservatively scaled regression logic to simulate
+                    how changes in healthcare spending or education could affect life expectancy outcomes.</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Technologies</h3>
+                <p style="color: #ccc;">Power BI • Power Query • DAX • Data Modeling • Scenario Analysis • Analytical
+                    Storytelling</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Key Features</h3>
+                <ul style="color: #ccc; margin-left: 20px; margin-bottom: 20px;">
+                    <li>Global life expectancy trends analysis (2000–2015)</li>
+                    <li>Developed vs developing country comparison</li>
+                    <li>Country-level deep dive with benchmarks</li>
+                    <li>Driver analysis (schooling, GDP, healthcare spending, mortality)</li>
+                    <li>What-If simulation for policy impact analysis</li>
+                </ul>
+
+                <h3 style="color: #e0c3fc; margin-top: 30px; margin-bottom: 15px;">Project Preview</h3>
+                <img src="BI1.jpg" alt="BI1" class="modal-img" onerror="this.src='BI1.png'">
+                <img src="BI2.jpg" alt="BI2" class="modal-img" onerror="this.src='BI2.png'">
+                <img src="BI3.jpg" alt="BI3" class="modal-img" onerror="this.src='BI3.png'">
+                <img src="BI4.jpg" alt="BI4" class="modal-img" onerror="this.src='BI4.png'">
+                <img src="BI5.jpg" alt="BI5" class="modal-img" onerror="this.src='BI5.png'">
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div id="modal-2" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 class="modal-title">LockX – Automated Deadlock Detection Tool</h2>
+            <div class="modal-body">
+                <p>LockX is a graph-based deadlock detection system designed to simulate how operating systems identify
+                    deadlocks in resource allocation scenarios.</p>
+                <p>The project models processes and resources using resource allocation graphs, allowing the system to
+                    detect cyclic dependencies that indicate a deadlock condition. Different system scenarios were
+                    simulated to validate detection accuracy and analyze algorithm performance.</p>
+                <p>The project also evaluates the limitations of detection-only approaches and discusses the importance
+                    of implementing recovery mechanisms in real operating systems.</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Technologies</h3>
+                <p style="color: #ccc;">Python • Graph Algorithms • Data Structures</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Key Features</h3>
+                <ul style="color: #ccc; margin-left: 20px; margin-bottom: 20px;">
+                    <li>Resource allocation graph modeling</li>
+                    <li>Cycle detection for identifying deadlocks</li>
+                    <li>Simulation of operating system resource scenarios</li>
+                    <li>Algorithm complexity and scalability analysis</li>
+                    <li>Evaluation of deadlock detection limitations</li>
+                </ul>
+
+                <h3 style="color: #e0c3fc; margin-top: 30px; margin-bottom: 15px;">Project Preview</h3>
+                <img src="WhatsApp Image 2026-03-26 at 9.02.35 PM (1).jpeg" alt="MEN1" class="modal-img"
+                    onerror="this.src='MEN1.png'">
+                <img src="WhatsApp Image 2026-03-26 at 9.02.35 PM.jpeg" alt="MEN3" class="modal-img"
+                    onerror="this.src='MEN3.png'">
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div id="modal-3" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 class="modal-title">Student Mental Health Data Analysis</h2>
+            <div class="modal-body">
+                <p>This project explores depression patterns among students using Python-based data science techniques.
+                    The analysis investigates how factors such as stress, CGPA, and social pressure influence mental
+                    health outcomes.</p>
+                <p>The dataset was cleaned and preprocessed to handle missing values and inconsistencies before
+                    performing exploratory data analysis (EDA). Statistical techniques and visualizations were used to
+                    uncover meaningful relationships between lifestyle factors and mental health indicators.</p>
+                <p>A machine learning classification model was also applied to estimate the likelihood of depression
+                    based on various predictors.</p>
+                <p>This project highlights how data-driven analysis can support mental health awareness and insight
+                    generation.</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Technologies</h3>
+                <p style="color: #ccc;">Python • Pandas • NumPy • Matplotlib • Seaborn • Machine Learning</p>
+
+                <h3 style="color: #fd883d; margin-top: 20px; margin-bottom: 10px;">Key Features</h3>
+                <ul style="color: #ccc; margin-left: 20px; margin-bottom: 20px;">
+                    <li>Data cleaning and preprocessing</li>
+                    <li>Exploratory data analysis (EDA)</li>
+                    <li>Correlation analysis of mental health factors</li>
+                    <li>Visualization of trends and patterns</li>
+                    <li>Predictive modeling for depression likelihood</li>
+                </ul>
+
+                <h3 style="color: #e0c3fc; margin-top: 30px; margin-bottom: 15px;">Project Preview</h3>
+                <img src="MEN1.jpg" alt="MEN1" class="modal-img" onerror="this.src='MEN1.png'">
+                <img src="MEN2.jpg" alt="MEN2" class="modal-img" onerror="this.src='MEN2.png'">
+                <img src="MEN3.jpg" alt="MEN3" class="modal-img" onerror="this.src='MEN3.png'">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
